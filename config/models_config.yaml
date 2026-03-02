@@ -1,0 +1,51 @@
+# ═══════════════════════════════════════════════════════════════
+# models_config.yaml — KI-Modelle für den Chatbot
+# ═══════════════════════════════════════════════════════════════
+# Diese Datei definiert, welche Modelle der Chatbot verwendet.
+# Das erste Modell in jeder Liste ist der Standard (wird automatisch geladen).
+# Weitere Modelle sind Alternativen, die in der Sidebar ausgewählt werden können.
+# ═══════════════════════════════════════════════════════════════
+
+
+# ── Utility-Modelle (lokal, via HuggingFace/SentenceTransformers) ──
+# Diese Modelle laufen direkt auf der GPU und werden über Python geladen.
+# Sie brauchen KEINEN separaten Server wie Ollama.
+utility_models:
+  # Reranker (CrossEncoder) — Bewertet Suchergebnisse neu
+  # Empfängt ein (Frage, Dokument)-Paar und gibt einen Relevanz-Score zurück
+  # Größere Modelle sind genauer, brauchen aber mehr VRAM
+  - "BAAI/bge-reranker-v2-m3"
+
+  # Embedding-Modell — Wandelt Text in Vektoren um (für die Suche)
+  # Bestimmt die Qualität der semantischen Suche
+  # 0.6B = 600 Millionen Parameter, guter Kompromiss aus Geschwindigkeit und Qualität
+  # - "Qwen/Qwen3-Embedding-0.6B"
+  
+  # Alternativ: Ein Embedding-Modell über Ollama ansteuern (GGUF-Format)
+  # Das Präfix "ollama:" sorgt dafür, dass die Anfragen an den lokalen Ollama-Server gehen
+  # Das Modell MUSS vorher in Ollama heruntergeladen worden sein (z.B. 'ollama pull qwen')
+  - "ollama:qwen3-embedding:0.6b"
+  # - "ollama:qwen"  # Nutzt je nach installiertem Tag das Qwen Modell (z.B. 4b/7b)
+
+# ── LLM-Modelle (via Ollama Server) ──
+# Diese Modelle laufen über den Ollama Server (muss separat gestartet sein).
+# Sie generieren die eigentlichen Antworten auf Benutzerfragen.
+# Format: "modellname:größe" — größere Modelle = bessere Antworten, mehr VRAM
+llm_models:
+  # Standard: Google Gemma 3, 4 Milliarden Parameter
+  # Guter Kompromiss aus Qualität und Geschwindigkeit, läuft auf den meisten GPUs
+  - "gemma3:4b"
+
+  # Alternative: Qwen 2.5, 32 Milliarden Parameter
+  # Beste Leistung und Qualität, aber sehr viel VRAM benötigt
+  - "qwen2.5:32b"
+
+  # Alternative: Google Gemma 3, 27 Milliarden Parameter
+  # Deutlich bessere Antworten, benötigt aber ~18 GB VRAM
+  - "gemma3:27b"
+
+# ── HyDE Query-Expansion Modell ──
+# Spezielles Modell, das exklusiv für den HyDE-Schritt genutzt wird.
+# Dieses Modell sollte idealerweise kleiner als das eigentliche LLM sein (z.B. gemma:2b).
+# Wenn dieser Wert leer ist (""), wird das aktuelle Haupt-LLM als Fallback genutzt.
+hyde_model_name: "gemma3:1b"

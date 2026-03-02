@@ -1,0 +1,51 @@
+# ═══════════════════════════════════════════════════════════════
+# config.yaml — Allgemeine Einstellungen des Chatbots
+# ═══════════════════════════════════════════════════════════════
+
+# ── 1. Pfade zu externen Prompts ──
+prompts:
+  glossary_path: prompts/glossary.json            # JSON-Datei mit Definitionen und Synonymen für GraphRAG
+  system_prompt_path: prompts/system_prompt.txt     # Der Haupt-Prompt, der das Verhalten des LLMs diktiert
+  embedding_prompt_path: prompts/embedding_prompt.txt # Prefix, der vor das Einbetten von Dokumenten gestellt wird (oft leer)
+  condenser_prompt_path: prompts/condenser_prompt.txt # Prompt, um aus dem Chat-Verlauf kontextualisierte Suchanfragen zu generieren
+  hyde_prompt_path: prompts/hyde_prompt.txt         # Prompt, der das LLM anweist, eine theoretische Handbuch-Antwort zu halluzinieren
+
+# ── 2. Datenbank-Einstellungen (LanceDB) ──
+database:
+  persist_path: database                            # Der physische Speicherort (Ordner) für die Vektor-Datenbank
+  saved_chats_path: saved_chats                   # Ordner für das automatische und manuelle Speichern von Chat-Verläufen
+  collection_name: initial_db                       # Start-Tabelle (wird programmatisch nach Embedding-Namen benannt)
+  force_rebuild: true                             # Wenn true: Die DB wird bei App-Neustart aus input_files/ überschrieben (Entwicklung!)
+
+# ── 3. Verarbeitung und Chunking ──
+processing:
+  max_tokens_per_chunk: 1024                        # Wie groß ein Textabschnitt (Chunk) maximal sein darf, bevor er getrennt wird
+  min_tokens_per_chunk: 20                          # Zu kleine Chunks (z.B. einzelne Satzfetzen) werden aussortiert
+  enable_semantic_chunking: true                    # Experimentell: Trennt Fließtexte an semantischen Brüchen (Cosine-Similarity)
+  enable_entity_extraction: true                    # Wenn true: Ein Regex-Extraktor zieht Nomen für das Hybrid-Boosting heraus
+
+# ── 4. RAG-Pipeline & Modell-Parameter ──
+pipeline:
+  # Anzeige in UI
+  show_sources: false                               # Sollen die Referenzen ("Quellen") unter jeder Antwort aufklappbar sein?
+  # Retrieval (Suche)
+  enable_hybrid_retrieval: true                     # Kombiniert klassische Vektorsuche (Semantik) mit FTS (Stichwortsuche)
+  hybrid_retrieval_boost_factor: 0.2                  # Wie stark reine Textübereinstimmungen gewertet werden
+  enable_query_expansion: true                      # Startet vor jeder Suche eine HyDE-Halluzination (Ans LLM → Dann in DB)
+  retrieval_top_k: 15                               # Wie viele Dokumente das initiale Retrieval aus der DB zieht (vor dem Reranking)
+  default_retrieval_top_k: 3                        # Veraltet / UI Standardwert
+  # Reranking (CrossEncoder)
+  use_reranker: true                                # Wenn true: Ein CrossEncoder sortiert und bewertet die Top K Suchergebnisse neu
+  min_absolute_score_threshold: 0.003                 # Gefundene Dokumente, deren Score unter diesem Wert liegt, werden verworfen
+  min_chunks_for_gap_detection: 4                     # Ab diesem Rang sucht der Filter nach signifikanten Lücken im Score (Gap-Detection)
+  gap_detection_factor: 0.1                           # Wie groß die Lücke im Reranker-Score sein muss, um den Cut zu rechtfertigen
+  min_chunks_to_llm: 1                              # Das LLM erhält mind. immer 1 Chunk, sofern einer gefunden wurde
+  max_chunks_to_llm: 5                              # Das LLM erhält max. 5 Chunks, selbst wenn der Reranker mehr gute findet (verhindert Prompt-bloat)
+  small_epsilon: 1e-05                                # Mathematischer Schutz vor Division durch 0 in komplexen Scoreberechnungen
+  # Sprachmodell Limits
+  temperature: 0.2                                  # 0 = strikt faktisch/deterministisch, 1 = kreativ/zufällig (bei RAG meist niedrig)
+  max_tokens: 2048                                  # Harte Begrenzung: Wie viele Worte (Tokens) das LLM als finale Antwort maximal generieren darf
+  max_context_window: 8192                          # VRAM-Schutz: Verhindert, dass Kontext + System Prompt + Verlauf das Modell überfüllen
+  # Pipeline Features
+  enable_conversation_memory: true                  # Wenn true: Das System reicht alte Nachrichten-Paare via Pipeline als Kontext an das LLM weiter
+  enable_ram_cache: true                            # Wenn true: Das Modell bleibt dauerhaft im Grafik-Speicher (VRAM). Wenn false: wird entladen.

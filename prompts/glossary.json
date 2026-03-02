@@ -1,0 +1,756 @@
+[
+    {
+        "alias": [
+            "Abschreibungen für Gebäude",
+            "Gebäudeabschreibung",
+            "AfA Gebäude",
+            "Gebäude-AfA",
+            "Immobilienabschreibung",
+            "Abschreibung Gebäude"
+        ],
+        "definition": "Ein fixer Abschreibungsbetrag in Höhe von 0,25 MEUR pro Periode. Dieser Betrag wird anteilig als Gemeinkosten auf die Kostenstellen Einkauf, Verwaltung, Fertigung, F & E sowie Vertrieb verteilt."
+    },
+    {
+        "alias": [
+            "Aktienkurs",
+            "Unternehmenswert",
+            "Börsenkurs",
+            "Share Price",
+            "Kurs",
+            "Aktienwert",
+            "Firmenwert"
+        ],
+        "definition": "Spiegelt den Gesamtwert des Unternehmens (ausgehend von 500.000 Aktien, Startwert 113,8 EUR) wider und fließt in die Berechnung der Shareholder Earnings ein. Er wird positiv beeinflusst durch das Eigenkapital der Periode, den Jahresüberschuss sowie durch aktuelle und kumulative Dividendenzahlungen. Ein schlechter Umweltbelastungsindikator beeinflusst den Aktienkurs direkt negativ."
+    },
+    {
+        "alias": [
+            "Ausschreibungen",
+            "Behördenaufträge",
+            "Tender",
+            "Ausschreibungsverfahren",
+            "Behördengeschäft",
+            "Öffentliche Aufträge"
+        ],
+        "definition": "Ein spezieller Absatzkanal für hohe Stückzahlen an Großkunden (z. B. Behörden). Das abgegebene Preisgebot darf den aktuellen Angebotspreis im Inlandsmarkt (Markt 1) nicht überschreiten. Der Zuschlag geht an den niedrigsten Preis oder bei Preisgleichheit an das Produkt mit besseren Merkmalen. Absatz und Umsatz erfolgen in der Folgeperiode, haben Lieferpriorität (Prio 1) und verursachen keine Distributionskosten."
+    },
+    {
+        "alias": [
+            "Betriebliche Altersvorsorge",
+            "Pensionsrückstellungen",
+            "bAV",
+            "Betriebsrente",
+            "Altersversorgung",
+            "Pensionen",
+            "Altersvorsorge"
+        ],
+        "definition": "Eine Zusage an alle Mitarbeiter, für die in jeder Periode Pensionsrückstellungen in Höhe von 5 % der Lohn- bzw. Gehaltssumme bilanziell neu zugeführt werden. Eine Erhöhung der Pensionsrückstellungen wirkt sich direkt positiv auf die Motivation der Fertigungsmitarbeiter aus."
+    },
+    {
+        "alias": [
+            "Betriebsstoffe",
+            "Energie",
+            "Strom",
+            "Hilfsstoffe",
+            "Produktionsenergie",
+            "Energieverbrauch"
+        ],
+        "definition": "Betriebsstoffe (wie z. B. Energie) werden automatisch beschafft und stehen immer im benötigten Umfang zur Verfügung. Je produziertem Gerät COPY I fallen hierfür pauschal Kosten in Höhe von 50 EUR an."
+    },
+    {
+        "alias": [
+            "Corporate Identity",
+            "CI",
+            "Unternehmensidentität",
+            "Unternehmensauftritt",
+            "Firmenimage"
+        ],
+        "definition": "Ausgaben für Corporate Identity (branchenüblich ca. 3,00 MEUR, Start 2,00 MEUR) bestimmen maßgeblich das Unternehmensimage und entfalten eine starke Nachwirkung in den Folgeperioden. Sie haben einen abnehmenden Grenznutzen, beeinflussen den Absatz indirekt positiv und steigern über das Image die Kundenzufriedenheit sowie die Mitarbeitermotivation."
+    },
+    {
+        "alias": [
+            "COPY I",
+            "Schwarz-Weiß-Kopierer",
+            "Kopiergerät",
+            "Produkt",
+            "Kopierer",
+            "Das Gerät",
+            "Unser Produkt"
+        ],
+        "definition": "Der hochwertige Schwarz-Weiß-Kopierer, den das Unternehmen fertigt und vertreibt. Seine Wettbewerbsfähigkeit und Marktakzeptanz werden zentral durch die Qualitätskriterien des Technologieindexes und des Ökologieindexes (beide Startwert 100,0) bestimmt."
+    },
+    {
+        "alias": [
+            "Deckungsbeitragsrechnung",
+            "DB-Rechnung",
+            "Teilkostenrechnung",
+            "DB",
+            "Deckungsbeitrag"
+        ],
+        "definition": "Ein Auswertungsinstrument des Rechnungswesens zur Ermittlung des Betriebsergebnisses der Absatzkanäle. Großabnehmer erzielen in der Regel geringere Deckungsbeiträge als der Facheinzelhandel."
+    },
+    {
+        "alias": [
+            "Desinvestition",
+            "Verschrottung",
+            "Anlagenverkauf",
+            "Maschinenverkauf",
+            "Stilllegung",
+            "Anlagenverschrottung",
+            "Maschine verschrotten",
+            "Anlage abbauen"
+        ],
+        "definition": "Die Verschrottung von bis zu maximal drei Fertigungsanlagen desselben Typs pro Periode. Die Anlage steht zu Beginn der Periode nicht mehr zur Verfügung, ihr Restbuchwert wird sofort als Sonstiger Aufwand abgeschrieben, und sie erzielt als Sonstigen Ertrag einen typspezifischen Schrotterlös (Typ A: 20 %, Typ B: 25 %, Typ C: 30 % des Restbuchwertes)."
+    },
+    {
+        "alias": [
+            "Dividendenzahlung",
+            "Dividende",
+            "Gewinnausschüttung",
+            "Ausschüttung",
+            "Aktionärsausschüttung"
+        ],
+        "definition": "Eine Ausschüttung an die Aktionäre, die im laufenden Jahr gezahlt wird und maximal dem kumulierten Gewinnvortrag der vorherigen Periode entsprechen darf. Höhere Auszahlungen steigern direkt den Aktienkurs und die Shareholder Earnings; müssen sie mangels liquider Mittel durch Kredite finanziert werden, verschlechtert dies das Bank-Rating."
+    },
+    {
+        "alias": [
+            "Eigenkapitalquote",
+            "EK-Quote",
+            "Eigenkapitalanteil",
+            "EK"
+        ],
+        "definition": "Eine finanzielle Kennzahl aus der Bilanz. Eine Erhöhung der Eigenkapitalquote sowie des absoluten Eigenkapitals wirkt sich direkt positiv auf das Rating des Unternehmens und den Aktienkurs aus. Das Eigenkapital der Vorperiode bestimmt zudem die Grenzen für Zinsaufschläge bei kurzfristigen Krediten."
+    },
+    {
+        "alias": [
+            "Einsatzstoffe",
+            "Teile",
+            "Rohstoffe",
+            "Vormaterial",
+            "Material",
+            "Bauteile",
+            "Komponenten",
+            "Fertigungsmaterial"
+        ],
+        "definition": "Materialien, von denen im Standard genau 1 Stück pro produziertem COPY I benötigt wird (Bedarf sinkt, falls Wertanalyseindex > 100). Sie stehen sofort am Anfang der Periode zur Verfügung, unterliegen Mengenrabatten beim Einkauf, verursachen 0,05 MEUR Lagerkosten pro 1.000 Stück Endbestand und werden bei Fehlbeständen automatisch per Luftfracht mit 20 % Preisaufschlag notbeschafft."
+    },
+    {
+        "alias": [
+            "End-of-Pipe-Investitionen",
+            "Umwelttechnik",
+            "Kläranlagen",
+            "Filter",
+            "Umweltanlagen",
+            "Nachrüstung",
+            "Umweltschutzanlagen"
+        ],
+        "definition": "Investitionen in nachgeschaltete Umwelttechnik, die über 10 Jahre linear abgeschrieben werden. Sie senken direkt den Umweltbelastungsindikator des gesamten Unternehmens und verhindern so Strafabgaben (Verschmutzungszertifikate) an die Umweltbehörde."
+    },
+    {
+        "alias": [
+            "Entlassungskosten",
+            "Abfindungen",
+            "Trennungskosten",
+            "Kündigungskosten",
+            "Personalfreisetzungskosten"
+        ],
+        "definition": "Einmalige Kosten in Höhe von 10.000 EUR für jeden entlassenen Mitarbeiter. Ein Personalabbau senkt zwar die Fehlzeiten, führt aber zu einem Rückgang der Mitarbeitermotivation und kann, falls mehr als 5 % der Mitarbeiter eines Bereichs entlassen werden, durch den Betriebsrat einen Sozialplan erzwingen."
+    },
+    {
+        "alias": [
+            "Expresssendungen",
+            "Luftfracht",
+            "Sondermaßnahmen",
+            "Notbeschaffung",
+            "Sonderfracht",
+            "Eilbestellung",
+            "Expresslieferung"
+        ],
+        "definition": "Ein automatischer Ausgleich durch den Einkauf, falls in einer Periode die vorhandenen Einsatzstoffe/Teile für die Produktion nicht ausreichen. Diese Maßnahme ist mit einem unmittelbaren Preisaufschlag von 20 % auf das Material verbunden."
+    },
+    {
+        "alias": [
+            "Facheinzelhandel",
+            "Markt 1",
+            "Markt 2",
+            "Einzelhandel",
+            "Händler",
+            "Inland",
+            "B2C",
+            "Fachhandel"
+        ],
+        "definition": "Der primäre inländische Markt, der über Vertriebsmitarbeiter bedient wird. Lieferungen dorthin verursachen 25,00 EUR Verpackungs- und Transportkosten pro Stück und haben eine geringere Lieferpriorität (Prio 3) als Ausschreibungen und Großabnehmer."
+    },
+    {
+        "alias": [
+            "Fehlzeiten",
+            "Krankheitstage",
+            "Ausfallzeiten",
+            "Abwesenheit",
+            "Krankenstand",
+            "Fehltage"
+        ],
+        "definition": "Ausfallzeiten, die das einsetzbare Personal in der Fertigung mindern. Sie steigen durch Personalaufbau (Neueinstellungen) und Belastung durch Prozess-Optimierungen. Sie sinken durch hohe Mitarbeitermotivation, Personalabbau, höhere Personalnebenkosten, Trainingsmaßnahmen und einen guten Umweltbelastungsindikator."
+    },
+    {
+        "alias": [
+            "Fertigungsanlagen",
+            "Fertigungsanlagen Typ A",
+            "Fertigungsanlagen Typ B",
+            "Fertigungsanlagen Typ C",
+            "Produktionsanlagen",
+            "Maschinen",
+            "Anlagen",
+            "Fertigungsstraßen",
+            "Produktionsstraßen",
+            "Typ A Anlage",
+            "Typ B Anlage",
+            "Typ C Anlage"
+        ],
+        "definition": "Produktionsmaschinen, von denen pro Typ maximal neun Stück beschafft und betrieben werden können (Startbestand: 4 Stück Typ A). Neue Anlagen stehen sofort in der Bestellperiode zur Verfügung, behalten ihre modellspezifische Kapazität und Umweltbelastung über ihre gesamte Laufzeit bei und können auch nach vollständiger Abschreibung weiter voll genutzt werden."
+    },
+    {
+        "alias": [
+            "Fertigungskapazität",
+            "Normale Kapazität",
+            "Verfügbare Kapazität I",
+            "Verfügbare Kapazität II",
+            "Verfügbare Kapazität III",
+            "Produktionskapazität",
+            "Kapazität",
+            "Anlagenkapazität",
+            "Maschinenkapazität",
+            "Maximale Stückzahl"
+        ],
+        "definition": "Die maximale Produktionsmenge (Bedarf: 1 Kapazitätseinheit pro COPY I). Die Normal-Kapazität wird durch den Instandhaltungsaufwand zur 'Verfügbaren Kapazität I' gemindert. Diese lässt sich durch den Rationalisierungsfaktor ('Verfügbare Kapazität II') und schließlich durch Überstunden um max. 10 % ('Verfügbare Kapazität III') erhöhen."
+    },
+    {
+        "alias": [
+            "Finanzinvestitionen",
+            "Wertpapiere",
+            "Geldanlagen",
+            "Festgeld",
+            "Anlagen",
+            "Finanzanlagen"
+        ],
+        "definition": "Der Kauf von Wertpapieren durch die Unternehmensleitung bei überschüssiger Liquidität. Diese erzeugen einen Zinsertrag (Start: 3,0 %) in der laufenden Periode und werden in der direkten Folgeperiode automatisch wieder verkauft und zurückgezahlt."
+    },
+    {
+        "alias": [
+            "Fluktuationsrate",
+            "Kündigungen",
+            "Personalabgang",
+            "Mitarbeiterfluktuation",
+            "Fluktuation",
+            "Personalabgänge",
+            "Mitarbeiterkündigungen",
+            "Abgänge"
+        ],
+        "definition": "Der Anteil der Mitarbeiter, die von sich aus kündigen und somit den Personalbestand reduzieren. Die Höhe dieser Fluktuationsrate ist wesentlich abhängig von der Höhe der gezahlten Personalnebenkosten (je höher die Kosten, desto geringer die Fluktuation)."
+    },
+    {
+        "alias": [
+            "Großabnehmer",
+            "Großkunden",
+            "B2B-Kunden",
+            "B2B",
+            "Key Accounts",
+            "Großaufträge"
+        ],
+        "definition": "Ein Absatzkanal, bei dem der Kunde den Preis und die maximale Liefermenge fixiert. Alle Unternehmen können Teilmengen anbieten. Die Lieferung hat Prio 2 (vor Einzelhandel), erfolgt noch in der Entscheidungsperiode, verursacht keine Distributionskosten, bringt jedoch meist geringere Deckungsbeiträge."
+    },
+    {
+        "alias": [
+            "Instandhaltung",
+            "Wartung",
+            "Reparatur",
+            "Instandhaltungsaufwand",
+            "Maschinenwartung",
+            "Anlagenwartung",
+            "Service"
+        ],
+        "definition": "Ausgaben zur Verringerung des maschinellen Verschleißes, die als einheitliche Entscheidung für alle Fertigungsanlagen eines Typs gelten (automatischer Mindestaufwand: 0,1 MEUR pro Anlage). Sie bestimmen unmittelbar den Verfügbarkeitsgrad der normalen Kapazität."
+    },
+    {
+        "alias": [
+            "Instandhaltung in der Verwaltung",
+            "Verwaltungswartung",
+            "Wartungsverträge",
+            "Büroinstandhaltung",
+            "IT-Wartung",
+            "Verwaltungsinstandhaltung"
+        ],
+        "definition": "Fixkosten für die Funktionserhaltung von Büroanlagen wie Kopierern und Computern in der Verwaltung. Diese sind durch feste Wartungsverträge auf exakt 1,00 MEUR Kosten pro Periode festgelegt."
+    },
+    {
+        "alias": [
+            "Kurzfristiger Kredit",
+            "Kurzfristiges Fremdkapital",
+            "Bankkredit kurzfristig",
+            "Kurzläufer",
+            "Kurzfristige Schulden",
+            "Kurzfristiges Darlehen"
+        ],
+        "definition": "Ein Darlehen mit einer Laufzeit von 1 Periode, das sofort verzinst und in der Folgeperiode automatisch zurückgezahlt wird. Der Zinssatz (Start 8,0 %) ist abhängig vom Rating und der Eigenkapitalhöhe der Vorperiode. Überschreitet der Kreditbetrag das einfache oder doppelte Eigenkapital, werden Zinsaufschläge fällig."
+    },
+    {
+        "alias": [
+            "Langfristiger Kredit",
+            "Langfristiges Fremdkapital",
+            "Darlehen",
+            "Langläufer",
+            "Langfristige Schulden",
+            "Bankdarlehen"
+        ],
+        "definition": "Ein Kredit mit einer Laufzeit von 10 Perioden ohne Möglichkeit zur vorzeitigen Rückzahlung. Der Zinssatz (Start 7,0 %) ist variabel, wird entsprechend der allgemeinen Zinsentwicklung angepasst und kann sich durch Änderungen des Bank-Ratings verändern."
+    },
+    {
+        "alias": [
+            "Kundenzufriedenheit",
+            "Kundenzufriedenheitsindex",
+            "KZI",
+            "Customer Satisfaction",
+            "Zufriedenheit",
+            "Kundenmeinung",
+            "CSAT"
+        ],
+        "definition": "Ein als Index gemessener psychologischer Einflussfaktor auf die Nachfrage (Startwert 100). Er wird positiv beeinflusst durch gute Technologie, Ökologie, Unternehmensimage sowie ein gutes Preis-Leistungs-Verhältnis. Lieferunfähigkeit wirkt sich negativ aus. Ein hoher Index verbessert wiederum das Rating des Unternehmens."
+    },
+    {
+        "alias": [
+            "Lagerkosten Einsatzstoffe",
+            "Lager Einsatzstoffe",
+            "Materiallager",
+            "Vormateriallager",
+            "Rohstofflager",
+            "Teilelager"
+        ],
+        "definition": "Die Kosten für die Lagerung nicht verbrauchter Materialien. Für jede angefangene 1.000 Stück im Endbestand fallen 0,05 MEUR Lagerkosten an. Die Bestandsbewertung erfolgt per Mischkalkulation."
+    },
+    {
+        "alias": [
+            "Lagerkosten Fertigprodukte",
+            "Lager Fertigprodukte",
+            "Fertigwarenlager",
+            "Endproduktlager",
+            "Kopiererlager",
+            "Produktlager"
+        ],
+        "definition": "Die Kosten für die Lagerung produzierter, aber unverkaufter Geräte. Für jede angefangene 1.000 Stück COPY I im Endbestand fallen 0,10 MEUR Lagerkosten an. Auch hier wird der Bestand mittels Mischkalkulation bewertet."
+    },
+    {
+        "alias": [
+            "Lernkurve",
+            "Erfahrungskurve",
+            "Lerneffekt",
+            "Erfahrungszuwachs",
+            "Lerneffekte"
+        ],
+        "definition": "Der sukzessive Erfahrungszuwachs der Mitarbeiter durch Routine. Die kumulierte Menge der produzierten Einheiten über alle gespielten Perioden führt automatisch zu einer Steigerung der Arbeitsproduktivität, ausgedrückt im Produktivitätsindex II (Startwert 1,00)."
+    },
+    {
+        "alias": [
+            "Lieferunfähigkeit",
+            "Fehlmengen",
+            "Lieferengpass",
+            "Out-of-Stock",
+            "Nicht-Lieferfähigkeit",
+            "Lieferausfall",
+            "Stock-out",
+            "Unbefriedigte Nachfrage"
+        ],
+        "definition": "Tritt ein, wenn das Unternehmen durch Marketing mehr Nachfrage erzeugt, als es befriedigen kann. Dies schädigt die Kundenzufriedenheit. 80 % der unbefriedigten Nachfrage werden automatisch gemäß Marktanteil auf die verbleibenden lieferfähigen Unternehmen umverteilt."
+    },
+    {
+        "alias": [
+            "Marketing-Mix",
+            "4 Ps",
+            "Product Price Place Promotion",
+            "Vermarktungsstrategie",
+            "Marketingmaßnahmen"
+        ],
+        "definition": "Das abgestimmte Bündel aus Produktpolitik (Technologie/Ökologie), Preispolitik, Kommunikationspolitik (Werbung/CI) und Distributionspolitik (Vertriebspersonal). Diese Kombination generiert in Konkurrenz zu den Mitbewerbern den Gesamtabsatz und kann unter Umständen auch das allgemeine Marktvolumen stärker oder schwächer wachsen lassen."
+    },
+    {
+        "alias": [
+            "Marktforschungsbericht",
+            "Marktforschung",
+            "Konkurrenzanalyse",
+            "Marktstudie",
+            "MaFo",
+            "Wettbewerbsbericht",
+            "Branchenanalyse"
+        ],
+        "definition": "Ein freiwillig beziehbarer Bericht für 0,10 MEUR pro Periode. Er liefert essenzielle Wettbewerbsinformationen der Konkurrenten zu Preis, Verkäuferanzahl, Werbe- und CI-Budget sowie deren Technologie- und Ökologieindizes."
+    },
+    {
+        "alias": [
+            "Mitarbeitermotivation",
+            "Motivationsindex",
+            "Motivation",
+            "Leistungsbereitschaft",
+            "Arbeitsmoral",
+            "Mitarbeiterzufriedenheit"
+        ],
+        "definition": "Ein Index (Start 1,0), der die Leistungsbereitschaft des Fertigungspersonals misst. Sie senkt Nacharbeit und Fehlzeiten, steigert Produktivität (Index I) und Rating. Positiv beeinflusst durch: Auslastung bei ca. 98 %, starkes Image, hohe Personalnebenkosten, Pensionsrückstellungen, Training und Produktqualität. Negativ beeinflusst durch Prozess-Optimierung und schnelle Personalbewegungen (Wachstum oder Entlassungen)."
+    },
+    {
+        "alias": [
+            "Nacharbeit",
+            "Ausschuss",
+            "Qualitätsmängel",
+            "Rework",
+            "Fehlerhafte Produkte",
+            "Produktionsfehler",
+            "Mängel",
+            "Fehlerquote"
+        ],
+        "definition": "Zusätzliche Kosten in der Fertigung durch Qualitätsmängel. Diese steigen aufgrund erhöhter Komplexität bei hohem Technologie- oder Wertanalyseindex an. Der Aufwand lässt sich durch höhere Personalnebenkosten (bessere Bezahlung) und hohe Mitarbeitermotivation senken."
+    },
+    {
+        "alias": [
+            "Neueinstellungskosten",
+            "Recruitingkosten",
+            "Beschaffungskosten Personal",
+            "Einarbeitungskosten",
+            "Einstellungskosten",
+            "Hiringkosten"
+        ],
+        "definition": "Kosten in Höhe von einmalig 12.500 EUR pro neuem Mitarbeiter. In der Fertigung führt der Personalaufbau zu Einarbeitungseffekten, welche den Produktivitätsindex I senken und die Fehlzeiten vorübergehend erhöhen. Bei hohem Technologieindex sind zudem zusätzliche Neueinstellungen im Einkauf notwendig."
+    },
+    {
+        "alias": [
+            "Ökologieindex",
+            "Öko-Index",
+            "Umweltfreundlichkeit Produkt",
+            "Ökologie",
+            "Grüner Index",
+            "Umweltindex Produkt"
+        ],
+        "definition": "Eine durch F & E verbesserbare Produktbewertung (Startwert 100,0) bezüglich Energieverbrauch, Recyclefähigkeit und Emissionsgehalt des Kopierers. Ein hoher Indexwert, insbesondere in Relation zur Konkurrenz, gilt als wichtiges Qualitätskriterium, welches Marktakzeptanz und Kundenzufriedenheit steigert."
+    },
+    {
+        "alias": [
+            "Personalnebenkosten",
+            "Lohnnebenkosten",
+            "PNK",
+            "Sozialabgaben",
+            "Arbeitgeberanteil",
+            "LNK"
+        ],
+        "definition": "Sozialleistungen des Arbeitgebers (Start 40 %, gesetzliches Minimum 37 %, max. Senkung 3 %-Punkte pro Periode). Eine Erhöhung senkt die Fluktuationsrate (Kündigungen) stark, reduziert Fehlzeiten und Nacharbeit deutlich und erhöht die Mitarbeitermotivation."
+    },
+    {
+        "alias": [
+            "Personalqualifikationsindex",
+            "Qualifikationsindex",
+            "PQI",
+            "Mitarbeiterqualifikation",
+            "Qualifikation",
+            "Know-how Index"
+        ],
+        "definition": "Ein Index (Start 1,00), der durch Ausgaben für Mitarbeitertraining in der Fertigung steigt und unmittelbar den Produktivitätsindex I anhebt. Findet kein Training statt, sinkt der Wert durch 'Verlernen' automatisch um 0,01 Punkte pro Periode."
+    },
+    {
+        "alias": [
+            "Preispolitik",
+            "Preis",
+            "Verkaufspreis",
+            "Angebotspreis",
+            "Pricing",
+            "Kopiererpreis",
+            "Marktpreis"
+        ],
+        "definition": "Die Festlegung des Preises auf dem Inlandsmarkt (Start 3.000 EUR), was ein zentrales Marketinginstrument zur Konkurrenzdifferenzierung darstellt. Preisänderungen haben sofortige, drastische und inverse Auswirkungen auf die abgesetzte Menge."
+    },
+    {
+        "alias": [
+            "Produktivität",
+            "Tatsächliche Produktivität",
+            "Mitarbeiterproduktivität",
+            "Ausbringungsmenge",
+            "Stück pro Mitarbeiter",
+            "Fertigungsmenge pro Kopf"
+        ],
+        "definition": "Die real produzierte Stückzahl COPY I pro Fertigungsmitarbeiter in einer Periode. Sie ergibt sich aus der Basisvorgabe (50 Einheiten) multipliziert mit dem Produktivitätsindex I (Qualifikation/Motivation) und dem Produktivitätsindex II (Lernkurve)."
+    },
+    {
+        "alias": [
+            "Produktivitätsindex I",
+            "PI I",
+            "Prod-Index I",
+            "Produktivität I"
+        ],
+        "definition": "Ein dynamischer Multiplikator für die Fertigungsproduktivität. Er ergibt sich als Summe aus den Wirkungen von Prozess-Optimierung, Personalqualifikation (Training) und Mitarbeitermotivation, wird jedoch durch Einarbeitungszeiten aufgrund von Neueinstellungen geschmälert. Ein hoher Wert verbessert das Rating."
+    },
+    {
+        "alias": [
+            "Produktivitätsindex II",
+            "PI II",
+            "Prod-Index II",
+            "Produktivität II"
+        ],
+        "definition": "Ein durch die Lern- bzw. Erfahrungskurve bestimmter Multiplikator (Start 1,00), der sich mit der kumulierten Menge an jemals produzierten Kopiergeräten über alle Perioden hinweg automatisch durch den Routinenzuwachs der Mitarbeiter erhöht."
+    },
+    {
+        "alias": [
+            "Prozessoptimierung",
+            "Prozessoptimierungsindex",
+            "PO",
+            "Prozessverbesserung",
+            "Ablaufoptimierung",
+            "Fertigungsoptimierung",
+            "Prozesse"
+        ],
+        "definition": "Investitionen in rationellere Arbeitsabläufe der Fertigung (Startindex 1,00), die den Produktivitätsindex I direkt steigern. Die einhergehende Arbeitsverdichtung belastet jedoch die Mitarbeiter, was die Fehlzeiten nach oben treibt und die Mitarbeitermotivation senkt."
+    },
+    {
+        "alias": [
+            "Rationalisierung",
+            "Rationalisierungsfaktor",
+            "Rati-Faktor",
+            "Effizienzsteigerung Anlagen",
+            "Rati",
+            "Anlagenoptimierung"
+        ],
+        "definition": "Ein einheitlich auf alle Fertigungsanlagen eines Typs anwendbares Budget zur Kapazitätssteigerung. Die sofort voll als Kosten verbuchten Ausgaben steigern kumulativ den Rationalisierungsfaktor, welcher die 'Verfügbare Kapazität I' zur höheren 'Verfügbaren Kapazität II' multipliziert."
+    },
+    {
+        "alias": [
+            "Rating",
+            "Bonität",
+            "Kreditwürdigkeit",
+            "Bank-Rating",
+            "Rating-Note",
+            "Bankbewertung",
+            "Kreditrating"
+        ],
+        "definition": "Eine von der Hausbank vergebene Punktezahl (Start 87), die die Kreditkonditionen der nächsten Periode bestimmt. Sie steigt bei hohem Eigenkapital(-quote), guten Cash Flows, hoher Kundenzufriedenheit, Mitarbeitermotivation und Technologie. Die Inanspruchnahme von Überziehungskrediten oder kreditfinanzierten Dividenden senkt das Rating."
+    },
+    {
+        "alias": [
+            "Shareholder Earnings",
+            "Aktionärsrendite",
+            "Total Shareholder Return",
+            "Vermögenszuwachs Aktionäre",
+            "TSR",
+            "Shareholder Value"
+        ],
+        "definition": "Eine Kennzahl im Teilnehmerbericht 14, die den kumulierten Vermögenszuwachs der Aktionäre seit Erwerb der Aktien ausweist. Sie errechnet sich additiv aus den über alle Perioden ausgeschütteten Dividenden und den Kurssteigerungen der Aktie."
+    },
+    {
+        "alias": [
+            "Sozialplan",
+            "Sozialplankosten",
+            "Entlassungsplan",
+            "Betriebsrat-Strafen",
+            "Restrukturierungskosten"
+        ],
+        "definition": "Zusätzliche Kosten und Verpflichtungen, die der Spielleiter (Betriebsrat) dem Unternehmen auferlegen kann, falls in den Bereichen Fertigung, F & E oder Vertrieb in einer Periode mehr als 5 % der Belegschaft entlassen werden."
+    },
+    {
+        "alias": [
+            "Steuern aus Einkommen & Ertrag",
+            "Steuerbelastung",
+            "Steuern",
+            "Ertragssteuern",
+            "Körperschaftssteuer",
+            "Gewerbesteuer",
+            "Steuerabgaben",
+            "Unternehmenssteuern"
+        ],
+        "definition": "Eine gesetzliche Abgabe in Höhe von 45 % auf das Ergebnis der gewöhnlichen Geschäftstätigkeit plus/minus das außerordentliche Ergebnis. Die Zahlung erfolgt sofort in der laufenden Periode; Verluste werden vorgetragen und steuermindernd mit künftigen Gewinnen verrechnet."
+    },
+    {
+        "alias": [
+            "Technologieindex",
+            "Tech-Index",
+            "Produkttechnologie",
+            "Qualitätsindex",
+            "Technologie",
+            "Technik-Index",
+            "Ausstattung"
+        ],
+        "definition": "Eine durch F & E verbesserbare Kennzahl (Start 100,0) für Kopiergeschwindigkeit, Qualität und Bedienung. Ein hoher Wert erhöht den Absatz, die Kundenzufriedenheit und das Rating. Die gestiegene Komplexität führt jedoch in der Fertigung zu mehr Nacharbeit und erfordert zusätzliches Personal im Einkauf."
+    },
+    {
+        "alias": [
+            "Training für Fertigungsmitarbeiter",
+            "Training",
+            "Trainingsmaßnahmen",
+            "Weiterbildung",
+            "Schulung",
+            "Personalentwicklung",
+            "Mitarbeitertraining"
+        ],
+        "definition": "Ausgaben (branchenüblich 2-4 Tage à ca. 800 EUR) zur Qualifizierung der Fertigungsmitarbeiter. Sie wirken dem natürlichen Wissensverlust ('Verlernen') entgegen, erhöhen den Personalqualifikationsindex (Produktivität), senken die Fehlzeiten und steigern die Mitarbeitermotivation."
+    },
+    {
+        "alias": [
+            "Überstunden",
+            "Überstundenfaktor",
+            "Überstundenzuschlag",
+            "Mehrarbeit",
+            "Sonderschichten",
+            "Zusatzschichten",
+            "Mehrstunden"
+        ],
+        "definition": "Werden automatisch für Mitarbeiter oder Anlagen aktiviert (bis max. 10 %), wenn die geplante Fertigungsmenge die normale Kapazität oder Personaldecke übersteigt. Sie verursachen pro Periode 2,50 MEUR sprungfixe Aufsichtskosten sowie 25 % Lohnzuschlag auf die während der Überstundenzeit anfallenden Gehälter."
+    },
+    {
+        "alias": [
+            "Überziehungskredit",
+            "Kontokorrentkredit",
+            "Dispo",
+            "Illiquiditätskredit",
+            "Strafkredit",
+            "Überziehung",
+            "KK-Kredit"
+        ],
+        "definition": "Ein bei Illiquidität automatisch eingeräumter Notkredit, der den Kassenbestand auf exakt 0,1 MEUR auffüllt. Er schlägt mit einem sehr hohen, in der gleichen Periode fälligen Zinssatz (Start 13,0 %) zu Buche, wird in der Folgeperiode getilgt und verschlechtert das Rating erheblich."
+    },
+    {
+        "alias": [
+            "Umweltbelastungsindikator",
+            "UBI",
+            "Unternehmens-Umweltbelastung",
+            "Umweltbelastung",
+            "Umweltverschmutzung",
+            "Emissionswert"
+        ],
+        "definition": "Der aktuelle Durchschnitt der Umweltindizes der genutzten Fertigungsanlagen. Ist dieser zu hoch (Index < 100,00), werden Abgaben für Verschmutzungszertifikate fällig. Ein schlechter Wert drückt zudem den Absatz, den Aktienkurs, das Unternehmensimage, die Mitarbeitermotivation und treibt die Fehlzeiten in die Höhe. Er lässt sich durch Investitionen in Umwelttechnik verbessern."
+    },
+    {
+        "alias": [
+            "Umweltindex der Fertigungsanlagen",
+            "Anlagen-Umweltindex",
+            "Ökologie Fertigung",
+            "Maschinen-Ökologie",
+            "Anlagen-Emissionen"
+        ],
+        "definition": "Ein konstanter, modellspezifischer Kennwert, den jede Fertigungsanlage über ihre gesamte Nutzungsdauer beibehält. Er bestimmt maßgeblich den Umweltbelastungsindikator des Unternehmens und lässt sich nur durch Verschrottung alter und Beschaffung neuer Anlagen verändern."
+    },
+    {
+        "alias": [
+            "Unternehmensimage",
+            "Image",
+            "Ruf",
+            "Reputation",
+            "Public Relations",
+            "PR",
+            "Bekanntheitsgrad"
+        ],
+        "definition": "Ein öffentlicher Wahrnehmungsindex, der durch hohe Ausgaben für Corporate Identity stark positiv und durch eine hohe betriebliche Umweltbelastung negativ beeinflusst wird. Ein starkes Image treibt den Absatz an und erhöht spürbar sowohl die Kundenzufriedenheit als auch die Mitarbeitermotivation."
+    },
+    {
+        "alias": [
+            "Verfügbarkeitsgrad",
+            "Anlagenverfügbarkeit",
+            "Nutzungsgrad",
+            "Maschinenverfügbarkeit",
+            "Einsatzbereitschaft"
+        ],
+        "definition": "Ein Faktor, der bestimmt, wie viel der normalen Kapazität der Fertigungsanlagen nach abnutzungsbedingtem Verschleiß noch nutzbar ist. Er wird durch festgelegte Instandhaltungsausgaben direkt gesteuert und definiert die 'Verfügbare Kapazität I'."
+    },
+    {
+        "alias": [
+            "Verpackungs- und Transportkosten",
+            "Distributionskosten",
+            "Logistikkosten",
+            "Lieferkosten",
+            "Frachtkosten",
+            "Transport",
+            "Versandkosten"
+        ],
+        "definition": "Automatisch anfallende Kosten in Höhe von pauschal 25,00 EUR für jeden einzelnen Kopierer, der zur Belieferung an den inländischen Facheinzelhandel (Markt 1) abgesetzt wird. Bei Großabnehmern und Ausschreibungen fallen diese Kosten nicht an."
+    },
+    {
+        "alias": [
+            "Verschmutzungszertifikat",
+            "Emissionsabgabe",
+            "Abgabe an die Umweltbehörde",
+            "Umweltstrafe",
+            "Strafzahlung Umwelt",
+            "Umweltabgabe"
+        ],
+        "definition": "Eine Strafzahlung an die Umweltbehörde (in Periode 0 betrug sie 1,50 MEUR), die fällig wird, wenn das Unternehmen die gesetzliche Umweltnorm (Umweltbelastungsindikator von 100,00) nicht erfüllt. Die Abgabe berechnet sich pro fehlendem Indexpunkt in der aktuellen Periode."
+    },
+    {
+        "alias": [
+            "Vertriebsmitarbeiter",
+            "Vertriebspersonal",
+            "Verkäufer",
+            "Außendienst",
+            "Sales Force",
+            "Vertriebler",
+            "Verkäuferanzahl"
+        ],
+        "definition": "Das in der Distributionspolitik eingesetzte Verkaufspersonal für den Inlandsmarkt 1 (Start 100 Mitarbeiter). Ein verstärkter Personaleinsatz erhöht die Absatzchancen signifikant, wobei die positive Wirkung auf den Verkauf über mehrere Perioden andauert."
+    },
+    {
+        "alias": [
+            "Verwaltungskosten",
+            "Overhead",
+            "Gemeinkosten Verwaltung",
+            "Administrative Kosten",
+            "Wasserkopf",
+            "Admin-Kosten"
+        ],
+        "definition": "Umfassen die automatisch umsatzabhängig geregelten Personalkosten aus Personalwesen, Finanzabteilung und allgemeinen Diensten, die als Gemeinkosten umsatzanteilig auf Produkte verteilt werden, sowie die pauschalen Wartungsverträge (1,00 MEUR) für die Verwaltungsinstandhaltung."
+    },
+    {
+        "alias": [
+            "Wechselkurs",
+            "Foreign Currency Unit",
+            "FCU",
+            "Währungskurs",
+            "Devisenkurs",
+            "Wechselkursrisiko"
+        ],
+        "definition": "Ein Faktor in späteren Perioden für den Export in Auslandsmärkte, da dort der Verkaufspreis in Foreign Currency Units (FCU) festgelegt wird. Das Unternehmen muss die Preise unter Berücksichtigung des Währungsrisikos umrechnen."
+    },
+    {
+        "alias": [
+            "Werbung",
+            "Werbebudget",
+            "Werbeausgaben",
+            "Marketingbudget",
+            "Kommunikationsausgaben",
+            "Promotion",
+            "Reklame"
+        ],
+        "definition": "Ein absatzsteigerndes Marketinginstrument (Startbudget 6,00 MEUR) mit stärkster Wirkung in der Entscheidungsperiode und leichten Nachwirkungen in Folgeperioden. Bis zu einer Verdopplung der Ausgaben ist eine Absatzsteigerung möglich (danach wirkungslos), wobei die relative Differenz zum Werbebudget der Konkurrenten entscheidend ist."
+    },
+    {
+        "alias": [
+            "Wertanalyse",
+            "Wertanalyseindex",
+            "WA",
+            "WA-Index",
+            "Materialeinsparung",
+            "Materialeffizienz",
+            "Wertschöpfung"
+        ],
+        "definition": "Investitionen in F & E zur Materialeinsparung. Übersteigt der Wertanalyseindex den Wert 100,0, wird pro gefertigtem COPY I weniger als eine Einheit Einsatzstoffe/Teile benötigt. Diese Modifikation erhöht jedoch die Fehleranfälligkeit der Produkte und verursacht in der Fertigung mehr Kosten für Nacharbeit (Ausschuss)."
+    },
+    {
+        "alias": [
+            "Zahlungsverhalten der Kunden",
+            "Zahlungsverhalten",
+            "Kundenzahlungsmoral",
+            "Forderungslaufzeit",
+            "Debitorenziel",
+            "Zahlungsmoral"
+        ],
+        "definition": "Die Quote der tatsächlichen Zahlungseingänge: Generell (inklusive Großabnehmer und Ausschreibungen) werden 80 % der erwirtschafteten Umsatzerlöse sofort in der aktuellen Periode eingezahlt, während die restlichen 20 % als 'Forderungen aus Lieferungen und Leistungen' bilanziert werden und erst in der Folgeperiode liquiditätswirksam sind."
+    },
+    {
+        "alias": [
+            "Zinsaufschlag",
+            "Risikoaufschlag",
+            "Strafzins",
+            "Zinserhöhung",
+            "Zins-Penale"
+        ],
+        "definition": "Zusätzliche Strafzinsen auf kurzfristige Kredite, die je nach Verschuldungsgrad im Verhältnis zum Eigenkapital anfallen. Übersteigt das kurzfristige Kreditvolumen das einfache Eigenkapital, werden 2 %-Punkte Aufschlag auf die Differenz fällig; übersteigt es das doppelte Eigenkapital, fallen für diesen Teil 4 %-Punkte an."
+    }
+]

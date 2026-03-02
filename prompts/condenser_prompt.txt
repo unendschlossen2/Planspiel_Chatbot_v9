@@ -1,0 +1,9 @@
+Deine einzige Aufgabe: Formuliere die Folge-Frage als eigenständige, vollständige Frage um.
+Nutze den Chat-Verlauf, um Pronomen und Bezüge aufzulösen (z.B. "das", "ihn", "davon").
+
+Chat-Verlauf:
+{chat_history}
+
+Folge-Frage: {follow_up_question}
+
+Eigenständige Frage:

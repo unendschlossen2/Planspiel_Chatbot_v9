@@ -1,0 +1,32 @@
+# ═══════════════════════════════════════════════════════════════
+# requirements.txt — Python-Abhängigkeiten für den RAG-Chatbot
+# ═══════════════════════════════════════════════════════════════
+# HINWEIS: PyTorch (torch, torchvision, torchaudio) wird NICHT hier
+# installiert, sondern separat über install.bat, da die Version
+# von der Grafikkarte abhängt (NVIDIA/AMD/CPU).
+# ═══════════════════════════════════════════════════════════════
+
+# Web-Oberfläche
+streamlit
+
+# KI-Modelle
+sentence-transformers
+transformers
+huggingface-hub
+ollama
+
+# Vektordatenbank + Volltextsuche
+lancedb
+tantivy
+
+# Text-Verarbeitung
+langchain
+langchain-text-splitters
+
+# Konfiguration
+pydantic
+PyYAML
+ruamel.yaml
+
+# Sonstige
+numpy
